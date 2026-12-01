@@ -3,7 +3,7 @@
 ## Securing Orbital AI Infrastructure Through Human Accountability, CISSP Governance, and Human-AI Partnership
 
 ### 1. Vision
-AI computing is leaving the ground: in October 2026 Google launched the first TPU-equipped test satellite of Project Suncatcher and later reported running its Gemma 4 model in orbit, and in November 2026 it signed with Blue Origin to launch multiple computing satellites in 2029, while other companies are already operating AI chips in space.
+AI computing is leaving the ground: in October 2026 a major technology company launched the first test satellite carrying its AI processors and later reported running one of its AI models in orbit, and in November 2026 it signed an agreement with a launch provider to send multiple computing satellites into orbit in 2029, while other companies are already operating AI chips in space.
 
 This series asks how such orbital AI infrastructure can be defended, grounding each idea in real incidents, published standards, and CISSP practice, and clearly marking which designs are proposals for the future rather than technology that exists today.
 
@@ -15,11 +15,14 @@ This series asks how such orbital AI infrastructure can be defended, grounding e
 ### 3. How the Series Is Numbered
 * **SCD-001, SCD-002, …**: Main papers of the Space Cyber Defense Series.
 * **SCD-001-1 to SCD-001-5**: Deep-dive papers that expand each main paper.
-* Papers in the companion repository use plain numbers such as #001, so the SCD prefix always identifies a paper from this series.
+* Papers in CySA Study Notes use plain numbers such as #001, and papers in the AI Guardian Series use the AIG prefix, so the SCD prefix always identifies a paper from this series.
 
-### 4. Companion Repository
-The enterprise security foundations behind this series, from SIEM and incident response to the eight CISSP domains, are documented in the companion repository:
-👉 [Koki's Technical Paper Series — CySA-Study-Notes](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+### 4. Related Repositories
+The enterprise security foundations behind this series, from SIEM and incident response to the eight CISSP domains, are documented in CySA Study Notes, and the AI security and fraud defense side of the same ideas is developed in the AI Guardian Series.
+
+👉 [CySA Study Notes (CSN) — Koki's Technical Paper Series](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+
+👉 [AI Guardian Series (AIG) — Guardian AI Versus Criminal AI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
 ---
 # 宇宙サイバー防衛シリーズ（SCD） — プロジェクト「アストライオス・シールド」
@@ -27,7 +30,7 @@ The enterprise security foundations behind this series, from SIEM and incident r
 ## 人の説明責任、CISSPに基づく統治、および人とAIの協働による軌道上のAI基盤の防御
 
 ### 1. ビジョン
-AIの計算基盤は地上を離れつつあります。2026年10月、GoogleはProject SuncatcherのTPUを搭載した最初の試験衛星を打ち上げ、その後、軌道上でGemma 4モデルを動かしたと報告しました。さらに2026年11月には、2029年に複数の計算衛星を打ち上げる契約をBlue Originと結び、ほかの企業もすでに宇宙でAIチップを運用しています。
+AIの計算基盤は地上を離れつつあります。2026年10月、ある大手テクノロジー企業が自社のAI処理装置を搭載した最初の試験衛星を打ち上げ、その後、軌道上で自社のAIモデルを動かしたと報告しました。さらに同社は2026年11月、2029年に複数の計算衛星を打ち上げる契約を打ち上げ事業者と結び、ほかの企業もすでに宇宙でAIチップを運用しています。
 
 本シリーズは、こうした軌道上のAI基盤をどう守るかを問い、それぞれの考えを実際の事件、公開された標準、CISSPの実践に基づかせるとともに、どの設計が今ある技術ではなく将来に向けた提案なのかを明確に示します。
 
@@ -39,11 +42,14 @@ AIの計算基盤は地上を離れつつあります。2026年10月、Googleは
 ### 3. シリーズの番号の付け方
 * **SCD-001、SCD-002 …**: 宇宙サイバー防衛シリーズの本編です。
 * **SCD-001-1〜SCD-001-5**: 各本編を掘り下げる深掘りの論文です。
-* 関連リポジトリの論文は #001 のような番号だけを使うため、SCDが付いていれば必ずこのシリーズの論文です。
+* CySA学習ノートの論文は #001 のような番号だけを、AIガーディアン・シリーズの論文は「AIG-」を使うため、SCDが付いていれば必ずこのシリーズの論文です。
 
 ### 4. 関連リポジトリ
-本シリーズの土台となる、SIEMやインシデント対応からCISSPの8つのドメインまでの企業向けセキュリティの基礎は、関連リポジトリにまとめています。
-👉 [Koki's Technical Paper Series — CySA-Study-Notes](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+本シリーズの土台となる、SIEMやインシデント対応からCISSPの8つのドメインまでの企業向けセキュリティの基礎はCySA学習ノートに、同じ考えをAIセキュリティと詐欺の防止へ広げたものはAIガーディアン・シリーズにまとめています。
+
+👉 [CySA学習ノート（CSN） — Kokiの技術論文シリーズ](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+
+👉 [AIガーディアン・シリーズ（AIG） — 守るAIと犯罪のAI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
 ---
 ## Technical Paper Index
