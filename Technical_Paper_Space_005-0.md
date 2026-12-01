@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-005
+# Space Cyber Defense SCD-005
 
 ## The Cosmic Sweeper — Space Debris, Orbital Denial of Service, and Trustworthy Collision Avoidance Under Human Command
 
@@ -42,7 +42,7 @@ As orbits fill with satellites and debris, collision avoidance has become a cont
 Authenticated tracking data, maneuver screening, AI that operates within fixed safety limits, and qualified people who decide on any action that could create debris together keep the cosmic sweeper working for everyone.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-005
+# 宇宙サイバー防衛 SCD-005
 
 ## 宇宙の掃除人 — 宇宙ごみ、軌道上のサービス妨害、および人の指揮のもとでの信頼できる衝突回避
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002
+# Space Cyber Defense SCD-002
 
 ## The Invisible Shield — Securing Laser Communications Through Layered Authentication, Physical-Layer Monitoring, and Human-Governed Response
 
@@ -42,7 +42,7 @@ Laser communications make space networks faster and harder to intercept, but the
 When AI handles speed and scale while qualified people hold final authority, and when organizations invest in the many professionals who keep these links running, the invisible shield becomes a real one.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002
+# 宇宙サイバー防衛 SCD-002
 
 ## 見えない盾 — 多層の認証、物理層の監視、および人が統治する対応によるレーザー通信の保護
 

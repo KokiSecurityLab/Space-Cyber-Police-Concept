@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002-4
+# Space Cyber Defense SCD-002-4
 
 ## Cross-Layer Correlation — Fusing Optical, Network, and Ground Evidence, AI-Assisted Analysis, and Team-Based Judgment
 
@@ -42,7 +42,7 @@ Attacks on space systems spread their traces across optical, network, ground, an
 AI makes that view possible at scale, while diverse teams of qualified people supply the context and accountability that turn correlations into sound decisions, and organizations that invest in those teams gain a defense that no automated tool can provide alone.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002-4
+# 宇宙サイバー防衛 SCD-002-4
 
 ## 層をまたぐ相関分析 — 光、ネットワーク、地上の証拠の統合、AIによる分析支援、およびチームによる判断
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-020
+# Space Cyber Defense SCD-020
 
 ## Astraeus Shield Integration — One Security Architecture Linking Ground, Space, and Cloud
 
@@ -42,7 +42,7 @@ Space cyber defense succeeds only when ground, space, and cloud are protected as
 The Astraeus Shield brings together the lessons of the first half of this series into one architecture, supported by AI and guided by people, so that missions can deliver their services safely and the people who depend on them can trust what space provides.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-020
+# 宇宙サイバー防衛 SCD-020
 
 ## アストレアの盾の統合 — 地上、宇宙、クラウドを結ぶひとつのセキュリティの設計
 

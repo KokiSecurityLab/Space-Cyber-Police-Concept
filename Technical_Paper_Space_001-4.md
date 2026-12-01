@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001-4
+# Space Cyber Defense SCD-001-4
 
 ## Mitigation Over Perfect Prevention — Assume-Breach Design, Root-of-Trust Recovery, and Learning Loops for Systems No Technician Can Reach
 
@@ -42,7 +42,7 @@ Perfect prevention is an illusion, and in orbit, where no technician can be sent
 Segmented design, recovery from a hardware root of trust, AI that detects and proposes, and CISSP-qualified people who approve irreversible actions and learn from each incident make orbital AI systems strong not because they never fail but because they always recover.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001-4
+# 宇宙サイバー防衛 SCD-001-4
 
 ## 完全な防止より緩和を — 侵害を前提とした設計、信頼の基点からの復旧、および技術者が行けないシステムのための学習の循環
 

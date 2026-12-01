@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-021
+# Space Cyber Defense SCD-021
 
 ## Geopolitical Neutrality — Tamper-Evident Records and Shared Registries for a Trusted Space Commons
 
@@ -42,7 +42,7 @@ In a world of competing narratives, tamper-evident records and shared registries
 By combining transparency logs, trustworthy detection on ground systems, international registries, neutral shared data, careful evidence standards, AI that helps monitor without taking sides, and fair-minded professionals, the space community can build a commons where trust is based on facts that anyone can verify.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-021
+# 宇宙サイバー防衛 SCD-021
 
 ## 地政学的な中立 — 信頼できる宇宙の共有地のための、改ざんが見える記録と共有の登録簿
 

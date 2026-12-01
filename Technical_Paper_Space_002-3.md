@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002-3
+# Space Cyber Defense SCD-002-3
 
 ## Beyond Signature Detection — Behavioral Baselines for Unknown Attacks, Defending the Detector, and Analyst-Led Triage
 
@@ -42,7 +42,7 @@ Signature detection remains useful, but space systems need behavioral baselines 
 Pairing explainable AI detection with qualified analysts who decide what counts as an incident lets defenders see further without surrendering judgment, and investing in those analysts secures both the mission and the future of the profession.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002-3
+# 宇宙サイバー防衛 SCD-002-3
 
 ## シグネチャ検知を超えて — 未知の攻撃のための挙動ベースライン、検知器の防御、および分析担当者が主導する選別
 

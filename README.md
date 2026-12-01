@@ -20,7 +20,7 @@ This series asks how such orbital AI infrastructure can be defended, grounding e
 ### 4. Related Repositories
 The enterprise security foundations behind this series, from SIEM and incident response to the eight CISSP domains, are documented in CySA Study Notes, and the AI security and fraud defense side of the same ideas is developed in the AI Guardian Series.
 
-👉 [CySA Study Notes (CSN) — Koki's Technical Paper Series](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+👉 [CySA Study Notes (CSN) — From SOC Operations to CISSP Governance](https://github.com/KokiSecurityLab/CySA-Study-Notes)
 
 👉 [AI Guardian Series (AIG) — Guardian AI Versus Criminal AI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 
@@ -47,7 +47,7 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 ### 4. 関連リポジトリ
 本シリーズの土台となる、SIEMやインシデント対応からCISSPの8つのドメインまでの企業向けセキュリティの基礎はCySA学習ノートに、同じ考えをAIセキュリティと詐欺の防止へ広げたものはAIガーディアン・シリーズにまとめています。
 
-👉 [CySA学習ノート（CSN） — Kokiの技術論文シリーズ](https://github.com/KokiSecurityLab/CySA-Study-Notes)
+👉 [CySA学習ノート（CSN） — SOCの運用からCISSPの統治まで](https://github.com/KokiSecurityLab/CySA-Study-Notes)
 
 👉 [AIガーディアン・シリーズ（AIG） — 守るAIと犯罪のAI](https://github.com/KokiSecurityLab/AI-Guardian-Concept)
 

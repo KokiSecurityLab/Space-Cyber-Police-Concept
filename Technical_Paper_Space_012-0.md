@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-012
+# Space Cyber Defense SCD-012
 
 ## Logical Intent Filtering — Runtime Guardrails for AI Agents in Space Operations
 
@@ -42,7 +42,7 @@ AI agents can make space operations faster and more responsive, but they can als
 By inspecting inputs, checking the intent of actions, testing commands safely, protecting policies outside the model, and keeping qualified people in charge of every consequential decision, the space community can welcome AI agents as trustworthy partners that help people do their work better.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-012
+# 宇宙サイバー防衛 SCD-012
 
 ## 論理的な意図のフィルタリング — 宇宙の運用で働くAIエージェントのための、実行時の安全柵
 

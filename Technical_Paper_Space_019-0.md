@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-019
+# Space Cyber Defense SCD-019
 
 ## The Last Resilience — Preparing for Solar Storms and Cyberattacks at the Same Time
 
@@ -42,7 +42,7 @@ The last resilience is the ability to survive when nature and attackers strike t
 By planning for dual crises, simplifying safe modes, protecting backups, preparing for hibernation and verified restart, using AI as an advisor, and keeping experienced, rested teams ready, the space community can make sure that even the worst day becomes one that systems and people can recover from.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-019
+# 宇宙サイバー防衛 SCD-019
 
 ## 最後の回復力 — 太陽嵐とサイバー攻撃が同時に来たときへの備え
 

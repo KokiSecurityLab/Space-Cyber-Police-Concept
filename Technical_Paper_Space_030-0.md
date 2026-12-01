@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-030
+# Space Cyber Defense SCD-030
 
 ## Mission Integrity — Human-Led Space Defense at the Midpoint of the Series
 
@@ -42,7 +42,7 @@ Mission integrity is the promise that a space mission serves the people who buil
 By measuring integrity, treating AI self-healing with care, guarding against poisoned patches, keeping human authority over change, and investing in skilled professionals, the space community can enter the second half of this series with a clear purpose: AI that strengthens human-led missions, never one that replaces the people who lead them.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-030
+# 宇宙サイバー防衛 SCD-030
 
 ## ミッションの完全性 — シリーズの折り返し点での、人が主導する宇宙防衛
 

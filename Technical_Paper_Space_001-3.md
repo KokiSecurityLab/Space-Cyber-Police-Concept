@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001-3
+# Space Cyber Defense SCD-001-3
 
 ## Sustained Vigilance — Continuous Monitoring Discipline, Analyst Sustainability, and Human-AI Teaming in Round-the-Clock Operations
 
@@ -42,7 +42,7 @@ Persistent vigilance is not a matter of willpower but of design, combining monit
 AI that watches without tiring, CISSP-qualified professionals who decide, and organizations that staff and support those professionals for the long term turn the commitment to protect into round-the-clock defense that orbital AI systems can depend on.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001-3
+# 宇宙サイバー防衛 SCD-001-3
 
 ## 持続する警戒 — 継続的監視の規律、分析担当者の持続可能性、および24時間運用における人とAIの協働
 

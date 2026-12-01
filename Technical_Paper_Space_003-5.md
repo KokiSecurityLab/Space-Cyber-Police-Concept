@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003-5
+# Space Cyber Defense SCD-003-5
 
 ## The Pride of Availability — Redundancy, Safe Modes, and Careful Change Management for Services That People Depend On
 
@@ -42,7 +42,7 @@ Availability is the security goal people notice most, because when it fails, pow
 Redundancy without shared weaknesses, safe modes that protect the core, staged updates approved by accountable people, and skilled operators who are valued rather than replaced give space services the reliability that society depends on.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003-5
+# 宇宙サイバー防衛 SCD-003-5
 
 ## 可用性の誇り — 人々が頼るサービスのための冗長化、セーフモード、および慎重な変更管理
 

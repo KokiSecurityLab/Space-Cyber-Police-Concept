@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-008
+# Space Cyber Defense SCD-008
 
 ## The Neutral Orbit — Fair Access, Concentration Risk, and Keeping Space Infrastructure Open and Secure for Everyone
 
@@ -42,7 +42,7 @@ When most of the world's satellites belong to one network, concentration itself 
 Shared principles of benefit for all, open standards, multi-provider resilience, AI allocation audited for fairness, and accountable people who decide on access keep orbit neutral and secure for every user.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-008
+# 宇宙サイバー防衛 SCD-008
 
 ## 中立な軌道 — 公平な利用、集中のリスク、および宇宙のインフラを誰にとっても開かれた安全なものに保つ
 

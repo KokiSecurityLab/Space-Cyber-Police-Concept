@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-023
+# Space Cyber Defense SCD-023
 
 ## Techno-Liberty Protocol — Fair, Private, and Accountable Security AI for Space Systems
 
@@ -42,7 +42,7 @@ Security AI and space data are powerful, and their power must be used fairly, pr
 By testing models for bias, protecting privacy in Earth observation, offering explanations and appeals, sharing security tools fairly, balancing monitoring with civil liberties, and keeping people responsible for decisions that affect others, the space community can build security that protects both missions and human freedom.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-023
+# 宇宙サイバー防衛 SCD-023
 
 ## テクノ・リバティの手順 — 宇宙システムのための、公平で、プライバシーを守り、説明責任のあるセキュリティAI
 

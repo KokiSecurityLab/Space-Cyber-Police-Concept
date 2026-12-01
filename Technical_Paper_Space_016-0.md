@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-016
+# Space Cyber Defense SCD-016
 
 ## Orbital Response Units — Incident Response for Space Systems Under NIST SP 800-61 Revision 3
 
@@ -42,7 +42,7 @@ Incident response for space systems must bridge long distances, limited contact,
 By connecting cyber and physical response, isolating and inspecting affected assets, practicing with realistic exercises, coordinating with partners, and keeping trained people in command, the space community can respond to incidents with confidence and keep essential services available for everyone.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-016
+# 宇宙サイバー防衛 SCD-016
 
 ## 軌道の対応部隊 — NIST SP 800-61 Rev.3にもとづく宇宙システムのインシデント対応
 

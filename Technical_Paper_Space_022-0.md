@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-022
+# Space Cyber Defense SCD-022
 
 ## Counter-Narrative Capture — Defending Trust Against Disinformation About Space Incidents
 
@@ -42,7 +42,7 @@ Disinformation turns trust into a target, so protecting space missions now inclu
 By recognizing false narratives and deepfakes, publishing verifiable statements, preparing crisis communication plans, building information literacy, using AI to detect falsehoods without letting it speak for the organization, and relying on honest professionals, the space community can keep public trust grounded in facts.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-022
+# 宇宙サイバー防衛 SCD-022
 
 ## 反対の語りをとらえる — 宇宙の事件をめぐる偽情報から信頼を守る
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-025
+# Space Cyber Defense SCD-025
 
 ## The Authentic Image — Detecting Manipulated and Synthetic Satellite Imagery
 
@@ -42,7 +42,7 @@ When satellite imagery can be faked in minutes, protecting authentic imagery bec
 Understanding how fakes mislead, recognizing the limits of detectors, checking metadata and provenance, analyzing image structure, combining AI screening with expert human review, and sharing knowledge across organizations together keep satellite imagery a trustworthy window on the world.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-025
+# 宇宙サイバー防衛 SCD-025
 
 ## 本物の画像 — 改ざんされた衛星画像と合成された衛星画像を見分ける
 

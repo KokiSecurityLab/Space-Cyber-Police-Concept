@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-029
+# Space Cyber Defense SCD-029
 
 ## Signal Volume Control — Defending Against Floods of Data, Alerts, Requests, and False Information
 
@@ -42,7 +42,7 @@ When attackers try to overwhelm rather than break in, the ability to control vol
 Recognizing floods against networks, people, and AI, limiting and prioritizing traffic, trusting verified sources, checking intelligence before acting on it, using AI to filter within human-set rules, and staffing teams adequately together let space missions stay focused on real threats even in a storm of noise.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-029
+# 宇宙サイバー防衛 SCD-029
 
 ## 信号の量の管理 — データ、警報、要求、偽の情報のあふれから守る
 

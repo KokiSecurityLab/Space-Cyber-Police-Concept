@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001
+# Space Cyber Defense SCD-001
 
 ## Threat Actor Behavior Analysis — Motivation-Based Profiling, Human-Centric Governance, and Defense Against AI-Orchestrated Intrusion
 
@@ -42,7 +42,7 @@ Attackers are best understood through motive, technique, and the decisions they 
 Pairing defensive AI with CISSP-qualified professionals who hold final authority and protecting the skilled workforce that orbital systems depend on build a defense that can win against AI-orchestrated attacks while keeping people at the center of a secure and hopeful future in space.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001
+# 宇宙サイバー防衛 SCD-001
 
 ## 脅威アクターの行動分析 — 動機に基づくプロファイリング、人間中心の統治、およびAIが主導する侵入への防御
 

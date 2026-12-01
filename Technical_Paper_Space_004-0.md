@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-004
+# Space Cyber Defense SCD-004
 
 ## The Swarm Immunity — Immune-Inspired Collective Defense for Mega-Constellations, With Human Command Over the Response
 
@@ -42,7 +42,7 @@ Mega-constellations are too large and too often out of contact to be defended on
 When satellites watch themselves and each other, while qualified people corroborate evidence and decide on serious responses, the swarm gains an immunity that is fast, resilient, and still accountable.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-004
+# 宇宙サイバー防衛 SCD-004
 
 ## 群れの免疫 — 人工免疫システムに学ぶ巨大衛星群の集団防御と、対応への人の指揮
 

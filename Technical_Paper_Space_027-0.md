@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-027
+# Space Cyber Defense SCD-027
 
 ## Cognitive Sovereignty — Protecting Human Judgment From AI Overreliance and Influence
 
@@ -42,7 +42,7 @@ The value of human oversight depends on whether human judgment remains independe
 Understanding automation bias and persuasive AI, training operators to spot AI errors, designing decision support that invites independent thinking, keeping honest records of human decisions, and valuing experienced people together ensure that AI strengthens human judgment in space operations rather than quietly replacing it.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-027
+# 宇宙サイバー防衛 SCD-027
 
 ## 判断の主権 — AIへの頼りすぎと影響から、人の判断を守る
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001-2
+# Space Cyber Defense SCD-001-2
 
 ## Social Engineering Defense — Out-of-Band Verification, Deepfake-Resistant Approval, and Protecting the People Who Hold the Keys
 
@@ -42,7 +42,7 @@ Social engineering succeeds by exploiting trust in familiar faces and voices, an
 Out-of-band confirmation, multi-person approval for irreversible actions, phishing-resistant keys, AI that warns but does not decide, and trained staff empowered to refuse together keep the people who hold the keys to orbital systems from becoming the attacker's easiest path.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001-2
+# 宇宙サイバー防衛 SCD-001-2
 
 ## ソーシャルエンジニアリング対策 — 別経路での確認、ディープフェイクに強い承認、および鍵を預かる人々の保護
 

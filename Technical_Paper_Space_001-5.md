@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001-5
+# Space Cyber Defense SCD-001-5
 
 ## AI as an Accountable Partner — Human Final Authority, Delegation Boundaries, and Oversight Rules for Orbital AI
 
@@ -42,7 +42,7 @@ AI becomes a trustworthy partner not by being given unlimited autonomy but by wo
 A delegation matrix, approval proportional to impact, full traceability, and the rule of human final authority, upheld by CISSP-qualified professionals, let orbital AI act at machine speed while people remain responsible for the decisions that shape missions and lives.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001-5
+# 宇宙サイバー防衛 SCD-001-5
 
 ## 説明責任を伴うパートナーとしてのAI — 人間の最終権限、委任の境界、および軌道上のAIのための監督の規則
 

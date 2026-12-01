@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-001-1
+# Space Cyber Defense SCD-001-1
 
 ## Adversary Capability Assessment — Separating Visible Aggression From Real Capability, Noise-Versus-Signal Triage, and Calm Response Discipline
 
@@ -42,7 +42,7 @@ Visible aggression and real capability are different things, and an adversary is
 AI that filters machine-generated noise, analysts who judge intent and own the response, and organizations that keep those analysts rather than replace them let defenders stay calm and accurate when AI-amplified attacks try to overwhelm them.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-001-1
+# 宇宙サイバー防衛 SCD-001-1
 
 ## 攻撃者の能力評価 — 目に見える攻撃性と実際の能力の区別、雑音と兆候の選別、および冷静な対応の規律
 

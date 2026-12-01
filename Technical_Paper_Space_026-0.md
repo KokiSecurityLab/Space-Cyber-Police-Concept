@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-026
+# Space Cyber Defense SCD-026
 
 ## The Clean Training Ground — Securing the Supply Chain of AI Models Used in Space
 
@@ -42,7 +42,7 @@ As AI models fly aboard spacecraft, their supply chain becomes part of mission s
 Clear AI bills of materials, protection against poisoned data, signed and verified models, careful management of third-party services, safe in-orbit update procedures, automated checks under human approval, and skilled AI security professionals together create a clean training ground for the AI that will help explore and protect space.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-026
+# 宇宙サイバー防衛 SCD-026
 
 ## きれいな学びの場 — 宇宙で使うAIモデルのサプライチェーンを守る
 

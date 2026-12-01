@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003-2
+# Space Cyber Defense SCD-003-2
 
 ## The Bridge to the Physical World — Securing Rendezvous, Proximity Operations, and Robotic Servicing Missions
 
@@ -42,7 +42,7 @@ Rendezvous and servicing missions turn cyber risks into collision risks, so navi
 Onboard autonomy that can always abort, combined with qualified people who decide when to commit to an approach, makes the bridge between digital commands and physical contact safe for everyone sharing the orbit.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003-2
+# 宇宙サイバー防衛 SCD-003-2
 
 ## 物理世界への架け橋 — ランデブー、近傍運用、およびロボットによる保守ミッションの保護
 

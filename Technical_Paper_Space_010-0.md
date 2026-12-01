@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-010
+# Space Cyber Defense SCD-010
 
 ## The Stellar Choreography — Protecting the Integrity of Time, Position, and Formation Flight
 
@@ -42,7 +42,7 @@ Time and position are the rhythm that keeps satellites, aircraft, and infrastruc
 By combining authenticated signals, cross-checks based on physical laws, AI that detects anomalies quickly, and skilled people who make the final decisions, the space community can keep this choreography safe and build a future where every satellite knows where and when it is with confidence.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-010
+# 宇宙サイバー防衛 SCD-010
 
 ## 星々の振り付け — 時刻、位置、編隊飛行の完全性を守る
 

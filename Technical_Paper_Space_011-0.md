@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-011
+# Space Cyber Defense SCD-011
 
 ## The Early Warning Line — Detecting Reconnaissance Before an Attack on Space Systems
 
@@ -42,7 +42,7 @@ Reconnaissance is the stage at which attackers are most visible and defenders ha
 By mapping exposure, watching for probing, reviewing public information, using deception, sharing warnings, and keeping skilled analysts in charge of interpretation, the space community can build an early warning line that lets people respond calmly before harm occurs.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-011
+# 宇宙サイバー防衛 SCD-011
 
 ## 早期警戒線 — 宇宙システムへの攻撃の前に、偵察を見つける
 

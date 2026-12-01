@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-018
+# Space Cyber Defense SCD-018
 
 ## The Cosmic Constitution — Responsible Codes of Conduct for Space and AI
 
@@ -42,7 +42,7 @@ A cosmic constitution is not a single document but a growing set of shared princ
 By combining international norms, transparency, a duty to help others, AI that supports compliance, and people who hold themselves accountable, the world can build a future in which space remains peaceful, safe, and open for the benefit of all humankind.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-018
+# 宇宙サイバー防衛 SCD-018
 
 ## 宇宙の憲法 — 宇宙とAIのための責任ある行動規範
 

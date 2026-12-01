@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-006
+# Space Cyber Defense SCD-006
 
 ## The Living Armor — Protecting Orbital AI Compute and Its Power, Thermal, and Firmware Foundations as One System
 
@@ -42,7 +42,7 @@ Orbital data centers combine processors, power, cooling, and firmware in a place
 Radiation-aware hardware, resilient firmware, independent power and thermal guardrails, protected AI workloads, and qualified people who approve every change allow AI computing in orbit to grow safely.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-006
+# 宇宙サイバー防衛 SCD-006
 
 ## 生きた鎧 — 軌道上のAI計算基盤と、その電力・熱・ファームウェアの土台を1つのシステムとして守る
 

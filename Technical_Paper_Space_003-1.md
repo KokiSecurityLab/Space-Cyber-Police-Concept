@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003-1
+# Space Cyber Defense SCD-003-1
 
 ## Energy as the Breath of Life — Securing Satellite Power Subsystems, Battery Management, and Energy-Aware AI Workloads
 
@@ -42,7 +42,7 @@ Energy is the first dependency of every spacecraft, and power subsystems control
 Protected hardware limits, reserved energy for essential functions, AI scheduling checked against safety rules, and human approval for risky power actions keep the breath of life flowing to orbital systems.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003-1
+# 宇宙サイバー防衛 SCD-003-1
 
 ## 命の呼吸としてのエネルギー — 衛星の電力サブシステム、バッテリー管理、およびエネルギーを考慮したAI処理の保護
 

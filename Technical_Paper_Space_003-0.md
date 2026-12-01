@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003
+# Space Cyber Defense SCD-003
 
 ## The Eternal Guardian — Securing Orbital Power Systems and Servicing Robots Where Cyber Commands Become Physical Motion
 
@@ -42,7 +42,7 @@ As satellites gain robotic arms, serviceable components, and power systems that 
 AI can operate these systems at the speed space requires, while qualified people approve every irreversible motion, and together they form an eternal guardian that keeps the energy flowing and the machines safe.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003
+# 宇宙サイバー防衛 SCD-003
 
 ## 永遠の守護者 — サイバー指令が物理的な動きに変わる軌道上の電力システムと保守ロボットの保護
 

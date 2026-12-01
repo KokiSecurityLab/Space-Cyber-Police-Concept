@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-014
+# Space Cyber Defense SCD-014
 
 ## Celestial Authentication — Combining Cryptography With Physical Evidence to Verify Spacecraft
 
@@ -42,7 +42,7 @@ Cryptography proves that a message was signed with the right key, but not that t
 By combining strong cryptography with signal fingerprints, timing, position, and sensor integrity, using AI to compare evidence quickly, and keeping trained people responsible for difficult decisions, the space community can build authentication grounded in both mathematics and the physical universe.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-014
+# 宇宙サイバー防衛 SCD-014
 
 ## 天空の認証 — 暗号と物理的な証拠を組み合わせて宇宙機を確かめる
 

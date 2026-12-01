@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003-3
+# Space Cyber Defense SCD-003-3
 
 ## Guarding Against Command Injection — Validating Command Content, Sanitizing Inputs, and Learning From On-Orbit Hacking Exercises
 
@@ -42,7 +42,7 @@ Command injection succeeds when systems check who sent a command but not what it
 Strict validation on board, careful use of AI assistants, human review of unusual commands, and broad training through realistic exercises keep the shadow commands out of orbit.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003-3
+# 宇宙サイバー防衛 SCD-003-3
 
 ## コマンド・インジェクションへの防御 — 指令の内容の検証、入力の無害化、および軌道上ハッキング演習からの学び
 

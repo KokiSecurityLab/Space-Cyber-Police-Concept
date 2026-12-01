@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-013
+# Space Cyber Defense SCD-013
 
 ## Biological Logic Healing — Designing Safe Self-Repair and Recovery for Space Systems
 
@@ -42,7 +42,7 @@ Self-repair can keep space systems alive through faults and attacks, but only wh
 By combining staged updates, reliable safe modes, protected roots of trust, AI that speeds diagnosis, and skilled people who guide every major repair, the space community can build systems that heal like living things and keep serving people for many years.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-013
+# 宇宙サイバー防衛 SCD-013
 
 ## 生物のような論理の治癒 — 宇宙システムのための安全な自己修復と回復の設計
 

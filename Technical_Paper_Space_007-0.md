@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-007
+# Space Cyber Defense SCD-007
 
 ## The Celestial Archive — Hardware Supply Chain Integrity and Lifecycle Stewardship for Orbital Platforms
 
@@ -42,7 +42,7 @@ Orbital platforms inherit every strength and weakness of the parts they are buil
 A living archive of hardware components, systematic supplier risk management, AI that searches the record under human oversight, and qualified people who make the final approvals give space systems a foundation of trust from the factory floor to retirement.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-007
+# 宇宙サイバー防衛 SCD-007
 
 ## 天空の記録庫 — 軌道上の基盤のためのハードウェアのサプライチェーンの完全性とライフサイクルの管理
 

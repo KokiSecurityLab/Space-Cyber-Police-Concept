@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-003-4
+# Space Cyber Defense SCD-003-4
 
 ## Monitoring the Robotic Pulse — Behavioral Monitoring of Actuators, Physical Plausibility Checks, and Human Judgment on Machine Motion
 
@@ -42,7 +42,7 @@ In robotic systems, authentication proves who sent a command, but only behavior 
 AI that learns normal motion, fixed physical limits that cannot be learned away, and qualified people who interpret unusual behavior together keep the robotic pulse steady and safe.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-003-4
+# 宇宙サイバー防衛 SCD-003-4
 
 ## ロボットの鼓動を監視する — アクチュエーターの挙動監視、物理的なもっともらしさの確認、および機械の動きに対する人の判断
 

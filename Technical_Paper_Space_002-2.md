@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002-2
+# Space Cyber Defense SCD-002-2
 
 ## Detecting the Digital Fingerprint — Physical-Layer Authentication, Its Limits, and Human Review Before Rejecting a Trusted Source
 
@@ -42,7 +42,7 @@ A transmitter's physical fingerprint gives defenders a second witness to identit
 By protecting the fingerprint models as AI assets and keeping trust decisions with qualified people, defenders can catch impostors without cutting off the genuine systems that people depend on.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002-2
+# 宇宙サイバー防衛 SCD-002-2
 
 ## デジタル指紋の検知 — 物理層の認証、その限界、および信頼してきた送信源を拒否する前の人による確認
 

@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002-5
+# Space Cyber Defense SCD-002-5
 
 ## Sensing the Cosmic Discord — Quantum Key Distribution, Physics-Based Eavesdropping Detection, and Human Governance of Quantum-Safe Keys
 
@@ -42,7 +42,7 @@ Quantum key distribution offers a rare advantage, making eavesdropping detectabl
 Space links will be safest when quantum keys and post-quantum cryptography work together, when AI monitors the signals while qualified people govern the keys, and when organizations invest in a broad workforce ready for the quantum era.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002-5
+# 宇宙サイバー防衛 SCD-002-5
 
 ## 宇宙の不協和音を感知する — 量子鍵配送、物理法則に基づく盗聴の検知、および耐量子の鍵の人による統治
 

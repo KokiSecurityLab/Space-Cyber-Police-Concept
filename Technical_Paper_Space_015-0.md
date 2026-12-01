@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-015
+# Space Cyber Defense SCD-015
 
 ## Dark Data Scrubbing — Keeping Shared Orbital Computing Clean of Residual Data, Hidden Channels, and Poison
 
@@ -42,7 +42,7 @@ Shared orbital computing brings great opportunity, but it also brings old data p
 Clearing memory between tenants, watching for covert channels, purifying training data, keeping only what is needed, using AI to find hidden problems, and giving trained people final responsibility together let orbital computing grow into a clean and trustworthy service for everyone who relies on it.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-015
+# 宇宙サイバー防衛 SCD-015
 
 ## 暗いデータの掃除 — 共有の軌道上の計算環境を、残ったデータ、隠れた通信路、汚染から守る
 

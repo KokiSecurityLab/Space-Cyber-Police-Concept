@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-017
+# Space Cyber Defense SCD-017
 
 ## The Mesh Firewall — Separation and Routing Security for Inter-Satellite Networks
 
@@ -42,7 +42,7 @@ Inter-satellite meshes are becoming the backbone of space communications, and th
 Delay-tolerant security, realistic understanding of quantum technology, synchronized network awareness, secure routing, strong segmentation, AI that optimizes within rules, and skilled engineers who set those rules together will make the network in the sky as trustworthy as the best networks on Earth.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-017
+# 宇宙サイバー防衛 SCD-017
 
 ## メッシュのファイアウォール — 衛星どうしのネットワークの分離と経路のセキュリティ
 

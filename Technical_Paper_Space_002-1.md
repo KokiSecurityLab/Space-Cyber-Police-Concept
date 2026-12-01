@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-002-1
+# Space Cyber Defense SCD-002-1
 
 ## Laser as the New Pulse — Radio Versus Optical Threat Models, Hybrid Link Resilience, and Human Control of Fallback Decisions
 
@@ -42,7 +42,7 @@ Laser links narrow the attack surface for interception but add new dependencies 
 Hybrid designs, monitored as one system and switched under the control of trained people who can recognize when a fallback is itself the attack, give space networks a pulse that keeps beating under pressure.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-002-1
+# 宇宙サイバー防衛 SCD-002-1
 
 ## 新たな鼓動としてのレーザー — 電波と光の脅威モデル、複合リンクの回復力、および切り替え判断の人による管理
 

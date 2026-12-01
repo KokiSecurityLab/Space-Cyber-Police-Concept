@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-028
+# Space Cyber Defense SCD-028
 
 ## Subordination of Power — Keeping Autonomous AI Agents Under Clear Rules and Human Authority
 
@@ -42,7 +42,7 @@ AI agents can make space operations faster and more capable, but only when their
 Clear rule precedence, least privilege, reliable safe stop, managed identities and credentials, complete auditing, technical enforcement outside the agent, gradual trust building, and accountable human owners together let agents serve missions without putting them at risk.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-028
+# 宇宙サイバー防衛 SCD-028
 
 ## 力の従属 — 自律するAIエージェントを、はっきりした規則と人の権限の下に保つ
 

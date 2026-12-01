@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-024
+# Space Cyber Defense SCD-024
 
 ## Sovereign Truth Anchoring — Proving Where Space Data Came From and That It Has Not Changed
 
@@ -42,7 +42,7 @@ As more of the world's decisions depend on space data, proving that data is genu
 Recorded provenance, signatures at the source, comparisons with ground truth, careful chain of custody, clear trust levels, AI processing that is itself traceable, and skilled people who interpret the evidence together anchor space data to the truth.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-024
+# 宇宙サイバー防衛 SCD-024
 
 ## 真実のつなぎとめ — 宇宙のデータがどこから来て、変えられていないことを証明する
 

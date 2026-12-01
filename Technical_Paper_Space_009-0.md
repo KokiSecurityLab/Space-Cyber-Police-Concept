@@ -1,4 +1,4 @@
-# Koki's Technical Paper — Space Cyber Defense Series SCD-009
+# Space Cyber Defense SCD-009
 
 ## The Sovereign Shield — Defending Space Systems Against State-Sponsored Intrusion, Espionage, and Hijacking
 
@@ -42,7 +42,7 @@ State-sponsored actors bring patience, resources, and strategic aims to attacks 
 Patched and hardened edges, isolated management networks, encrypted links, monitoring of nearby objects, AI that reveals quiet campaigns, and accountable leaders who decide in a crisis together form a sovereign shield that protects both operators and the public.
 
 ---
-# テクニカルペーパー 宇宙サイバー防衛シリーズ SCD-009
+# 宇宙サイバー防衛 SCD-009
 
 ## 主権の盾 — 国家が支援する侵入、諜報、乗っ取りから宇宙システムを守る
 
