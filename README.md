@@ -56,48 +56,53 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 
 | No | Project / Theme | Focus Area |
 | :--- | :--- | :--- |
-| SCD-001 | Threat Actor Behavior Analysis | Motivation-Based Profiling and Human-Centric Governance |
-| SCD-001-1 | Adversary Capability Assessment | Separating Visible Aggression From Real Capability |
-| SCD-001-2 | Social Engineering Defense | Out-of-Band Verification and Deepfake-Resistant Approval |
+| SCD-001 | Threat Actor Behavior Analysis | Motivation-Based Profiling and Governance |
+| SCD-001-1 | Adversary Capability Assessment | Separating Aggression From Real Capability |
+| SCD-001-2 | Social Engineering Defense | Out-of-Band, Deepfake-Resistant Approval |
 | SCD-001-3 | Sustained Vigilance | Continuous Monitoring and Human-AI Teaming |
 | SCD-001-4 | Mitigation Over Perfect Prevention | Assume-Breach Design and Root-of-Trust Recovery |
 | SCD-001-5 | AI as an Accountable Partner | Human Final Authority and Delegation Boundaries |
-| SCD-002 | The Invisible Shield | Layered Authentication, Physical-Layer Monitoring, and Human-Governed Response for Laser Links |
-| SCD-002-1 | Laser as the New Pulse | Radio Versus Optical Threat Models and Hybrid Link Resilience |
-| SCD-002-2 | Detecting the Digital Fingerprint | Physical-Layer Authentication and Human Review Before Rejection |
+| SCD-002 | The Invisible Shield | Layered Authentication for Laser Links |
+| SCD-002-1 | Laser as the New Pulse | Radio Versus Optical Threat Models |
+| SCD-002-2 | Detecting the Digital Fingerprint | Physical-Layer Authentication and Human Review |
 | SCD-002-3 | Beyond Signature Detection | Behavioral Baselines and Defending the Detector |
-| SCD-002-4 | Cross-Layer Correlation | Fusing Optical, Network, and Ground Evidence With Team Judgment |
-| SCD-002-5 | Sensing the Cosmic Discord | Quantum Key Distribution and Human Governance of Quantum-Safe Keys |
-| SCD-003 | The Eternal Guardian | Securing Orbital Power Systems and Servicing Robots |
-| SCD-003-1 | Energy as the Breath of Life | Power Subsystems, Battery Management, and Energy-Aware AI |
-| SCD-003-2 | The Bridge to the Physical World | Rendezvous, Proximity Operations, and Robotic Servicing |
-| SCD-003-3 | Guarding Against Command Injection | Command Content Validation and Input Sanitization |
+| SCD-002-4 | Cross-Layer Correlation | Fusing Optical, Network, and Ground Evidence |
+| SCD-002-5 | Sensing the Cosmic Discord | Quantum Key Distribution and Human Governance |
+| SCD-003 | The Eternal Guardian | Orbital Power Systems and Servicing Robots |
+| SCD-003-1 | Energy as the Breath of Life | Power Subsystems and Battery Management |
+| SCD-003-2 | The Bridge to the Physical World | Proximity Operations and Robotic Servicing |
+| SCD-003-3 | Guarding Against Command Injection | Command Validation and Input Sanitization |
 | SCD-003-4 | Monitoring the Robotic Pulse | Behavioral Monitoring of Actuators |
 | SCD-003-5 | The Pride of Availability | Redundancy, Safe Modes, and Change Management |
-| SCD-004 | The Swarm Immunity | Immune-Inspired Collective Defense for Mega-Constellations |
-| SCD-005 | The Cosmic Sweeper | Space Debris, Orbital Denial of Service, and Trustworthy Collision Avoidance |
-| SCD-006 | The Living Armor | Protecting Orbital AI Compute With Its Power, Thermal, and Firmware Foundations |
-| SCD-007 | The Celestial Archive | Hardware Supply Chain Integrity and Lifecycle Stewardship |
-| SCD-008 | The Neutral Orbit | Fair Access, Concentration Risk, and Open, Secure Space Infrastructure |
-| SCD-009 | The Sovereign Shield | Defending Against State-Sponsored Intrusion, Espionage, and Hijacking |
-| SCD-010 | The Stellar Choreography | Protecting the Integrity of Time, Position, and Formation Flight |
-| SCD-011 | The Early Warning Line | Detecting Reconnaissance Before an Attack on Space Systems |
-| SCD-012 | Logical Intent Filtering | Runtime Guardrails for AI Agents in Space Operations |
-| SCD-013 | Biological Logic Healing | Designing Safe Self-Repair and Recovery for Space Systems |
-| SCD-014 | Celestial Authentication | Combining Cryptography With Physical Evidence to Verify Spacecraft |
-| SCD-015 | Dark Data Scrubbing | Keeping Shared Orbital Computing Clean of Residual Data, Hidden Channels, and Poison |
-| SCD-016 | Orbital Response Units | Incident Response for Space Systems Under NIST SP 800-61 Revision 3 |
-| SCD-017 | The Mesh Firewall | Separation and Routing Security for Inter-Satellite Networks |
+| SCD-004 | The Swarm Immunity | Immune-Inspired Defense for Mega-Constellations |
+| SCD-004-1 | Strength in Decentralization | Dividing Detection Between Satellites and Hubs |
+| SCD-004-2 | The Satellite as a White Blood Cell | Lightweight Onboard Intrusion Detection |
+| SCD-004-3 | Identifying the Malicious Node | Trust Scoring, Corroboration, and Fair Review |
+| SCD-004-4 | The Quarantine Protocol | Isolating Satellites While Preserving Evidence |
+| SCD-004-5 | Collective Learning Across the Swarm | Federated Learning Against Poisoned Updates |
+| SCD-005 | The Cosmic Sweeper | Space Debris and Orbital Denial of Service |
+| SCD-006 | The Living Armor | Protecting Orbital AI Compute and Firmware |
+| SCD-007 | The Celestial Archive | Hardware Supply Chain Integrity |
+| SCD-008 | The Neutral Orbit | Fair Access and Concentration Risk |
+| SCD-009 | The Sovereign Shield | Defending Against State-Sponsored Intrusion |
+| SCD-010 | The Stellar Choreography | Integrity of Time, Position, and Formation |
+| SCD-011 | The Early Warning Line | Detecting Reconnaissance Before an Attack |
+| SCD-012 | Logical Intent Filtering | Runtime Guardrails for AI Agents |
+| SCD-013 | Biological Logic Healing | Safe Self-Repair and Recovery |
+| SCD-014 | Celestial Authentication | Cryptography With Physical Evidence |
+| SCD-015 | Dark Data Scrubbing | Residual Data, Hidden Channels, and Poison |
+| SCD-016 | Orbital Response Units | Incident Response Under NIST SP 800-61 |
+| SCD-017 | The Mesh Firewall | Routing Security for Inter-Satellite Networks |
 | SCD-018 | The Cosmic Constitution | Responsible Codes of Conduct for Space and AI |
-| SCD-019 | The Last Resilience | Preparing for Solar Storms and Cyberattacks at the Same Time |
-| SCD-020 | Astraeus Shield Integration | One Security Architecture Linking Ground, Space, and Cloud |
-| SCD-021 | Geopolitical Neutrality | Tamper-Evident Records and Shared Registries for a Trusted Space Commons |
-| SCD-022 | Counter-Narrative Capture | Defending Trust Against Disinformation About Space Incidents |
-| SCD-023 | Techno-Liberty Protocol | Fair, Private, and Accountable Security AI for Space Systems |
-| SCD-024 | Sovereign Truth Anchoring | Proving Where Space Data Came From and That It Has Not Changed |
-| SCD-025 | The Authentic Image | Detecting Manipulated and Synthetic Satellite Imagery |
-| SCD-026 | The Clean Training Ground | Securing the Supply Chain of AI Models Used in Space |
-| SCD-027 | Cognitive Sovereignty | Protecting Human Judgment From AI Overreliance and Influence |
-| SCD-028 | Subordination of Power | Keeping Autonomous AI Agents Under Clear Rules and Human Authority |
-| SCD-029 | Signal Volume Control | Defending Against Floods of Data, Alerts, Requests, and False Information |
-| SCD-030 | Mission Integrity | Human-Led Space Defense at the Midpoint of the Series |
+| SCD-019 | The Last Resilience | Solar Storms and Cyberattacks |
+| SCD-020 | Astraeus Shield Integration | Linking Ground, Space, and Cloud |
+| SCD-021 | Geopolitical Neutrality | Tamper-Evident Records and Shared Registries |
+| SCD-022 | Counter-Narrative Capture | Defending Trust Against Disinformation |
+| SCD-023 | Techno-Liberty Protocol | Fair, Private, and Accountable Security AI |
+| SCD-024 | Sovereign Truth Anchoring | Proving Where Space Data Came From |
+| SCD-025 | The Authentic Image | Detecting Manipulated Satellite Imagery |
+| SCD-026 | The Clean Training Ground | Securing the Supply Chain of AI Models |
+| SCD-027 | Cognitive Sovereignty | Protecting Human Judgment From AI Overreliance |
+| SCD-028 | Subordination of Power | Keeping AI Agents Under Human Authority |
+| SCD-029 | Signal Volume Control | Floods of Data, Alerts, and False Information |
+| SCD-030 | Mission Integrity | Human-Led Space Defense |
