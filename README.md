@@ -81,6 +81,11 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 | SCD-004-4 | The Quarantine Protocol | Isolating Satellites While Preserving Evidence |
 | SCD-004-5 | Collective Learning Across the Swarm | Federated Learning Against Poisoned Updates |
 | SCD-005 | The Cosmic Sweeper | Space Debris and Orbital Denial of Service |
+| SCD-005-1 | The Silent Bullet of Debris | Fragmentation Events and Investigating Breakups |
+| SCD-005-2 | Stopping Physical DoS Attacks | Counterspace Threats and Cyber-Kinetic Risks |
+| SCD-005-3 | Trajectory Prediction Integrity | Protecting Conjunction Data and Tracking Services |
+| SCD-005-4 | Transforming Waste into Wealth | Securing Active Debris Removal |
+| SCD-005-5 | Protecting the Road to the Stars | Secure End-of-Life Disposal and Zero Debris |
 | SCD-006 | The Living Armor | Protecting Orbital AI Compute and Firmware |
 | SCD-007 | The Celestial Archive | Hardware Supply Chain Integrity |
 | SCD-008 | The Neutral Orbit | Fair Access and Concentration Risk |
