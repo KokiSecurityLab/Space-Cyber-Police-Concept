@@ -87,6 +87,11 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 | SCD-005-4 | Transforming Waste into Wealth | Securing Active Debris Removal |
 | SCD-005-5 | Protecting the Road to the Stars | Secure End-of-Life Disposal and Zero Debris |
 | SCD-006 | The Living Armor | Protecting Orbital AI Compute and Firmware |
+| SCD-006-1 | Hardening the Central Brain | Telling Radiation Upsets From Attacks |
+| SCD-006-2 | The UPS as a Shield | Power Resilience for Orbital Compute |
+| SCD-006-3 | Autonomous Self-Maintenance | Firmware Resiliency in Orbit |
+| SCD-006-4 | Graceful Degradation | Keeping Essential Services Running |
+| SCD-006-5 | Symbiosis of Mind and Shell | Coordinating Thermal, Power, and Compute |
 | SCD-007 | The Celestial Archive | Hardware Supply Chain Integrity |
 | SCD-008 | The Neutral Orbit | Fair Access and Concentration Risk |
 | SCD-009 | The Sovereign Shield | Defending Against State-Sponsored Intrusion |
