@@ -93,6 +93,11 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 | SCD-006-4 | Graceful Degradation | Keeping Essential Services Running |
 | SCD-006-5 | Symbiosis of Mind and Shell | Coordinating Thermal, Power, and Compute |
 | SCD-007 | The Celestial Archive | Hardware Supply Chain Integrity |
+| SCD-007-1 | Strategic Resource Management | Hardware Bills of Materials |
+| SCD-007-2 | The Library of Fallen Parts | Failure Records and Counterfeit Detection |
+| SCD-007-3 | Physical Integrity Protection | Tamper Evidence and Trusted Manufacturing |
+| SCD-007-4 | Precision Decommissioning | Retiring Ground Equipment and Test Hardware |
+| SCD-007-5 | The Standard of Sustainable AI | Trustworthy Sustainability Claims |
 | SCD-008 | The Neutral Orbit | Fair Access and Concentration Risk |
 | SCD-009 | The Sovereign Shield | Defending Against State-Sponsored Intrusion |
 | SCD-010 | The Stellar Choreography | Integrity of Time, Position, and Formation |
