@@ -99,7 +99,17 @@ AIの計算基盤は地上を離れつつあります。2026年10月、ある大
 | SCD-007-4 | Precision Decommissioning | Retiring Ground Equipment and Test Hardware |
 | SCD-007-5 | The Standard of Sustainable AI | Trustworthy Sustainability Claims |
 | SCD-008 | The Neutral Orbit | Fair Access and Concentration Risk |
+| SCD-008-1 | Space as a Common Heritage | Treaty's Principles Into Security Practice |
+| SCD-008-2 | Countering Digital Monopolies | Dependence on a Single Space Provider |
+| SCD-008-3 | Transparency via Open Standards | Interoperable Protocols |
+| SCD-008-4 | Accessibility vs. Fortification | Balancing Open Space Data With Security |
+| SCD-008-5 | The Right to Look Up | Protecting Astronomy and the Night Sky |
 | SCD-009 | The Sovereign Shield | Defending Against State-Sponsored Intrusion |
+| SCD-009-1 | Resisting State-Sponsored Threats | Lessons From KA-SAT and Salt Typhoon |
+| SCD-009-2 | Distributed Control Authority | Spreading Command Capability Across Sites |
+| SCD-009-3 | Multi-Party Consensus Protocols | Threshold Cryptography for Critical Commands |
+| SCD-009-4 | Preventing Kinetic Hijacking | Protecting Propulsion Authority |
+| SCD-009-5 | Protecting Digital Sovereignty | Data Jurisdiction and Supply Chain Vetting |
 | SCD-010 | The Stellar Choreography | Integrity of Time, Position, and Formation |
 | SCD-011 | The Early Warning Line | Detecting Reconnaissance Before an Attack |
 | SCD-012 | Logical Intent Filtering | Runtime Guardrails for AI Agents |
